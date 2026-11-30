@@ -18,7 +18,7 @@ export default function Navbar() {
     <nav className="bg-pizza-dark sticky top-0 z-50 shadow-lg">
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
         <Link to="/" className="font-display text-pizza-orange text-xl font-bold tracking-wide">
-          🍕 <span className="text-white">Pizza</span> Palace
+          🍕 <span className="text-white">Cres</span> Pizza
         </Link>
 
         <div className="flex items-center gap-4 text-sm font-medium">
