@@ -37,7 +37,7 @@ export default function Home() {
               15+ signature recipes, wood-fired ovens, delivered in 30 minutes or it's free.
             </p>
             <div className="flex gap-4 flex-wrap">
-              <Link to="/menu" className="btn-primary text-base">🍕 Explore Menu</Link>
+              <Link to="/menu" className="btn-primary text-base">🍕 Explore Pizza's</Link>
               <Link to="/register" className="btn-outline text-base">Sign Up Free</Link>
             </div>
             <div className="flex gap-6 mt-8 flex-wrap">
